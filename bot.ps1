@@ -7,7 +7,7 @@ $PickupEnabled  = $true # auto-podnoszenie przedmiotow
 $PickupKey      = "Z"   # klawisz podnoszenia (w Metin2 domyslnie Z)
 $PickupInterval = 0.4   # co ile sekund wciskac klawisz podnoszenia
 $Background   = $true   # $true = wysylaj do okna gry nawet gdy jest w tle (komunikaty okna)
-$SpoofFocus   = $false  # $true = udawaj grze, ze okno jest aktywne (jesli w tle nic nie robi)
+$SpoofFocus   = $true  # $true = udawaj grze, ze okno jest aktywne (jesli w tle nic nie robi)
 $UseMouse     = $false # $true = klik PRAWYM w ekwipunku zamiast klawisza
 $MouseX       = 800    # pozycja slotu (przy $Background: wzgledem okna gry, inaczej na ekranie)
 $MouseY       = 600
