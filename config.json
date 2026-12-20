@@ -1,0 +1,15 @@
+{
+  "ProcessName": "metin2client",
+  "Method": 1,
+  "CapeSlot": 1,
+  "CapeInterval": 5.0,
+  "Randomize": false,
+  "PickupEnabled": true,
+  "PickupKey": "Z",
+  "PickupInterval": 0.4,
+  "Background": false,
+  "SpoofFocus": false,
+  "UseMouse": false,
+  "MouseX": 800,
+  "MouseY": 600
+}
