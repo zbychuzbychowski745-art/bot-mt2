@@ -1,0 +1,28 @@
+name: Build bot.exe
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ps2exe
+        shell: pwsh
+        run: Install-Module ps2exe -Force -Scope CurrentUser
+
+      - name: Build exe
+        shell: pwsh
+        run: Invoke-ps2exe -inputFile bot.ps1 -outputFile bot.exe -requireAdmin -title "Input test bot"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: bot
+          path: |
+            bot.exe
+            config.json
